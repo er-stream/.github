@@ -1,49 +1,25 @@
-# 🏥 Pronto Soccorso Italia
+# Pronto Soccorso Italia – mappa, affluenza e tempi di attesa
 
-**Trova il pronto soccorso più vicino a te**
+Trova il pronto soccorso più vicino e consulta affluenza, dati di triage e tempi di attesa dove ospedali e servizi sanitari regionali li pubblicano. La mappa è gratuita e accessibile dal browser e dalle app per iOS e Android.
 
----
+[Mappa dei pronto soccorso](https://prontosoccorsoitalia.it/maps) · [App Store](https://apps.apple.com/it/app/pronto-soccorso/id6736611412) · [Google Play](https://play.google.com/store/apps/details?id=com.prontosoccorsoitalia.android)
 
-### 🚀 **Panoramica**
+## Cerca i pronto soccorso per regione, provincia o comune
 
-*Pronto Soccorso Italia* è un'app che ti aiuta a trovare rapidamente e accedere ai servizi di pronto soccorso in tutta Italia, utilizzando dati in tempo reale e tecnologia di geolocalizzazione per garantire efficienza e convenienza ottimali.
+Cerca una struttura per nome o comune, oppure condividi la tua posizione per vedere i pronto soccorso in ordine di distanza. Ogni scheda raccoglie l’indirizzo, i recapiti disponibili e le indicazioni stradali. Puoi condividere il link a una scheda oppure partire dall’elenco della tua regione. [Esplora i pronto soccorso in Italia](https://prontosoccorsoitalia.it/pronto-soccorso)
 
----
+## Affluenza e dati di triage
 
-### 🔍 **Funzionalità Chiave**
+Al 21 novembre 2026 il catalogo comprendeva **927 schede di pronto soccorso**, di cui **513 con dati per categoria di triage**. Una stessa sede può avere più schede, per esempio quando ospita servizi specialistici.
 
-- ✔️ **Pronto soccorso geolocalizzati**: Visualizza i pronto soccorsi più vicini in base alla tua posizione.
-- ✔️ **Tempi di attesa e trattamento**: Controlla i tempi stimati per un accesso informato.
-- ✔️ **Indice di affluenza**: Scopri il livello di affollamento dei pronto soccorsi in tempo reale.
-- ✔️ **Navigazione integrata**: Avvia direttamente la navigazione utilizzando il tuo motore di mappe preferito.
+Dove l’ospedale o la regione pubblica i dati di triage, puoi consultare il numero di persone in attesa, in trattamento o in osservazione, suddivise per codice di priorità. Nella scheda trovi la fonte e l’ora dell’ultimo aggiornamento. La copertura e la frequenza degli aggiornamenti variano da struttura a struttura.
 
----
+## Mappa dei defibrillatori (DAE)
 
-### 🔗 **Link Utili**
+La mappa dei DAE mostra dove si trovano i defibrillatori censiti. Quando disponibili, la scheda riporta gli orari di accesso e le indicazioni per individuare il dispositivo sul posto. [Apri la mappa dei defibrillatori](https://prontosoccorsoitalia.it/dae)
 
-- 🌐 **Sito Web**: [Visita il sito ufficiale](https://www.prontosoccorsoitalia.it)
-- 📱 **App Android**: [Scarica da Google Play](https://play.google.com/store/apps/details?id=com.prontosoccorsoitalia.android)
-- 🍏 **App iOS**: [Scarica dall'App Store](https://apps.apple.com/it/app/pronto-soccorso/id6736611412)
+## Contatti e segnalazioni
 
----
+Ospedali e aziende sanitarie possono segnalarci una fonte pubblica di dati sull’affluenza o una correzione alla scheda di un presidio.
 
-### 🌐 **Informazioni**
-
-Sviluppata con la missione di migliorare l'accesso ai servizi di emergenza sanitaria in Italia, *Pronto Soccorso Italia* combina geolocalizzazione avanzata, dati sanitari e un design user-friendly per rendere più veloce e semplice trovare cure d'emergenza.
-
----
-
-### ✍️ **Contributi**
-
-Accogliamo con piacere contributi per migliorare l'app! Puoi segnalare bug, richiedere nuove funzionalità o inviare pull request tramite GitHub.
-
----
-
-### 📊 **Contatti**
-
-Per domande o supporto, scrivici a [prontosoccorsoinfo@gmail.com](mailto:prontosoccorsoinfo@gmail.com).
-
----
-
-### ✨ **Scarica oggi e spera che non ti serva 😄!**
-
+Per segnalare un problema, proporre una funzionalità o chiedere assistenza, scrivi a [prontosoccorsoinfo@gmail.com](mailto:prontosoccorsoinfo@gmail.com). Se la segnalazione riguarda una struttura o un DAE, indica il comune e il punto sulla mappa.
